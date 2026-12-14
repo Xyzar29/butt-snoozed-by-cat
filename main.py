@@ -10,10 +10,10 @@ import os
 import shutil
 
 # Final pick over the 14-alarms draft: a concrete culprit, two clock
-# times for the causal gap, and the cat's betrayed look as the sting.
+# times for the causal gap, and the cat yelling about late breakfast.
 EXCUSE = (
-    "My cat sat on my phone, butt-snoozed my 6:30 alarm, "
-    "and at 9:04 looked betrayed that I'd tell anyone."
+    "My cat butt-snoozed my 6:30 alarm, then yelled at me at 9:04 "
+    "for serving breakfast two hours late."
 )
 
 
